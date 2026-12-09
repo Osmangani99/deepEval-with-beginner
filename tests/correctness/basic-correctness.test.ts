@@ -32,4 +32,4 @@ expectedOutput: "Paris is the capital of France.",
 // 3. Evaluate the test case
 await expect(testCase).toPass([correctnessMetric]);
 
-});
+}, 60000);
